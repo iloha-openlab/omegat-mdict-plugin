@@ -15,7 +15,7 @@ jobs:
       with:
         distribution: 'temurin'
         java-version: '8'
-    - uses: gradle/gradle-build-action@v2.1.0
+    - uses: gradle/gradle-build-action@v3
       name: gradle test
       with:
         arguments: test
